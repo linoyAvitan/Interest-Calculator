@@ -77,22 +77,12 @@ GitHub Pages
 
 ---
 
-## 7. Future Improvements
+## 7. Live Demo
 
-• Monthly contributions
-• Comparison between two investment scenarios
-• Export results
-• Mobile optimization
-
+https://linoyavitan.github.io/Interest-Calculator
 ---
 
-## 8. Live Demo
-
-(Your GitHub Pages link goes here)
-
----
-
-## 9. How to Run Locally
+## 8. How to Run Locally
 
 1. Clone the repository
 2. Open the project folder
