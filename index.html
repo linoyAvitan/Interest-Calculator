@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interest Calculator</title>
+
+<link rel="stylesheet" href="./style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+
+<body>
+
+<header class="container">
+<h1>Interest Calculator</h1>
+<p class="subtitle">
+מחשבון ריבית שמציג סכום סופי והתפתחות לאורך זמן באמצעות גרף.
+</p>
+</header>
+
+<main class="container grid">
+
+<section class="card">
+<h2>קלט</h2>
+
+<form id="calcForm" class="form">
+
+<div class="row">
+<label for="mode">סוג חישוב</label>
+<select id="mode">
+<option value="savings">חיסכון</option>
+<option value="loan">הלוואה</option>
+</select>
+</div>
+
+<div class="row">
+<label for="principal">סכום התחלתי</label>
+<input id="principal" type="number" required>
+<small class="hint" data-hint="principal"></small>
+</div>
+
+<div class="row">
+<label for="rate">ריבית שנתית (%)</label>
+<input id="rate" type="number" required>
+<small class="hint" data-hint="rate"></small>
+</div>
+
+<div class="row">
+<label for="years">משך זמן (שנים)</label>
+<input id="years" type="number" required>
+<small class="hint" data-hint="years"></small>
+</div>
+
+<div class="row">
+<label for="compounding">תדירות צבירה</label>
+<select id="compounding">
+<option value="12">חודשי</option>
+<option value="4">רבעוני</option>
+<option value="1">שנתי</option>
+<option value="365">יומי</option>
+</select>
+<small class="hint" data-hint="compounding"></small>
+</div>
+
+<div class="actions">
+<button type="submit" class="btn">חשב</button>
+<button type="button" id="btnDemo" class="btn secondary">דוגמה</button>
+<button type="button" id="btnReset" class="btn ghost">איפוס</button>
+</div>
+
+<p class="error" id="errorBox"></p>
+
+</form>
+</section>
+
+<section class="card">
+
+<h2>תוצאה</h2>
+
+<div class="stats">
+<div class="stat">
+<div class="label">סכום סופי</div>
+<div class="value" id="finalAmount">—</div>
+</div>
+
+<div class="stat">
+<div class="label">שינוי מצטבר</div>
+<div class="value" id="deltaAmount">—</div>
+</div>
+
+<div class="stat">
+<div class="label">אחוז שינוי</div>
+<div class="value" id="deltaPercent">—</div>
+</div>
+</div>
+
+<div class="chartWrap">
+<canvas id="chart"></canvas>
+</div>
+
+<div class="explain">
+<h3>הסבר</h3>
+<p id="explanation">
+הזיני נתונים ולחצי חשב כדי לראות כיצד הריבית משפיעה על הסכום לאורך זמן.
+</p>
+</div>
+
+</section>
+
+</main>
+
+<footer class="container footer">
+⚠️ חישוב חינוכי בלבד.
+</footer>
+
+<script src="./script.js"></script>
+
+</body>
+</html>
